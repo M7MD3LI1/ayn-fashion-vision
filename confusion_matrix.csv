@@ -1,0 +1,11 @@
+,T-shirt/top,Trouser,Pullover,Dress,Coat,Sandal,Shirt,Sneaker,Bag,Ankle boot
+T-shirt/top,899,3,20,16,7,5,44,0,6,0
+Trouser,8,968,2,15,4,0,3,0,0,0
+Pullover,22,0,808,15,93,0,62,0,0,0
+Dress,39,4,16,896,29,0,12,0,4,0
+Coat,2,1,74,36,822,0,61,0,4,0
+Sandal,0,0,1,0,0,965,0,18,1,15
+Shirt,228,2,95,30,65,0,571,0,8,1
+Sneaker,0,0,0,0,0,19,0,946,0,35
+Bag,8,1,8,3,6,4,4,4,962,0
+Ankle boot,0,0,0,0,0,7,1,40,0,952
